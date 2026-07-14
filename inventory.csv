@@ -1,0 +1,6 @@
+DeviceID,Room,DeviceType,Status,IPAddress
+Projector_1,Room 301,Projector,Online,192.168.1.10
+Display_1,Room 302,Display,Offline,192.168.1.11
+Projector_2,Room 401,Projector,Online,192.168.1.12
+DSP_1,Auditorium,DSP,Online,192.168.1.13
+Switcher_1,Conference Room,Switcher,Offline,192.168.1.14
